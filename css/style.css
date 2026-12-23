@@ -304,17 +304,6 @@ h1 {
   max-width: 67ch;
 }
 
-.research-lead {
-  font-family: var(--serif);
-  font-size: 1.6rem;
-  line-height: 1.45;
-  letter-spacing: -0.015em;
-}
-
-.research-lead + p {
-  margin-top: 1rem;
-}
-
 .publication-list {
   list-style: none;
   padding: 0;
@@ -804,8 +793,39 @@ h1 {
   padding-block: 0.3rem;
 }
 
-.research-copy > p {
-  max-width: 62ch;
+.section-page-header.research-header {
+  margin-bottom: 0;
+}
+
+.research-copy section {
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.35rem 2.5rem;
+  padding-block: 1.6rem;
+}
+
+.research-copy section + section {
+  border-top: 1px solid var(--line);
+}
+
+.research-copy h2 {
+  color: var(--accent-hover);
+  font-size: 1.35rem;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.research-copy p {
+  text-wrap: balance;
+}
+
+.research-copy p span {
+  white-space: nowrap;
+}
+
+.research-copy .page-related-links {
+  margin-top: 0;
 }
 
 .page-related-links {
@@ -859,10 +879,6 @@ h1 {
   .talk-list > li {
     grid-template-columns: 1fr;
     gap: 0.4rem;
-  }
-
-  .desktop-break {
-    display: none;
   }
 
   .teaching-contacts {
@@ -983,8 +999,13 @@ h1 {
     padding-block: 2rem;
   }
 
-  .research-lead {
-    font-size: 1.4rem;
+  .research-copy section {
+    grid-template-columns: 1fr;
+    padding-block: 1.2rem;
+  }
+
+  .research-copy h2 {
+    font-size: 1.25rem;
   }
 
   .publication-list h2 {
